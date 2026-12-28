@@ -411,6 +411,22 @@ Use this as a learning checklist. Solve each question yourself, test edge cases,
 - [ ] Use `Selenium` to render a JavaScript-heavy page and extract dynamic content not available via `requests`.
 - [ ] Add `urllib.parse.urljoin` to properly resolve relative URLs to absolute.
 
+#### Project: Report Generator
+- [ ] Build a report generator that reads structured results from a CSV or JSON file and produces a human-readable text summary.
+- [ ] Add a function that renders the same data as a formatted Markdown table.
+- [ ] Add an HTML report template (using simple string formatting or `string.Template`) with a title, summary counts, and a results table.
+- [ ] Add command-line options (`--input`, `--format csv|json|html|md`, `--output`) using `argparse`.
+- [ ] Add logging that records how many records were processed, skipped, or failed, with a timestamp and run ID.
+- [ ] Handle malformed input rows gracefully and report them separately instead of crashing the whole run.
+
+#### Project: Remote Automation & Secure Communication Tool
+- [ ] Use `paramiko` to connect to an SSH server you own with key-based authentication and run a fixed, harmless command.
+- [ ] Add SFTP file upload and download using `paramiko.SFTPClient`, with host-key verification enabled.
+- [ ] Use the `cryptography` library to encrypt a config value with `Fernet` before writing it to disk, and decrypt it on load.
+- [ ] Add a command runner that executes a short allowlist of remote commands and logs each command, exit code, and output.
+- [ ] Handle authentication failures, timeouts, and unreachable hosts without leaking credentials in error messages or logs.
+- [ ] Store the SSH key path and remote host in a config file, never hardcoded in the script.
+
 #### Project: Educational Keylogger PoC
 - [ ] ⚠️ *Lab/test systems only.* Use `pynput.keyboard.Listener` to capture keystrokes and write them to a log file with timestamps.
 - [ ] Use `win32gui.GetWindowText(win32gui.GetForegroundWindow())` to log the active window title alongside keystrokes.
@@ -610,6 +626,49 @@ Use this as a learning checklist. Solve each question yourself, test edge cases,
 
 ### 🔴 Phase 4 — Advanced Projects
 
+#### Project: Web Crawler (Advanced)
+- [ ] Extend your Phase 3 crawler to run breadth-first across multiple domains within an explicit allowlist.
+- [ ] Add a scheduler that respects `robots.txt` crawl-delay and a configurable requests-per-second limit.
+- [ ] Use `Selenium` only for pages that fail to render meaningful content via `requests`, and fall back automatically.
+- [ ] Persist crawl state (visited URLs, queue, depth) so the crawl can resume after a restart.
+- [ ] Export a site map as JSON showing parent → child link relationships.
+
+#### Project: OSINT Framework
+- [ ] Combine your subdomain enumerator, website scraper, and system info extractor into one tool with a shared CLI.
+- [ ] Add a module that pulls public WHOIS data for a domain you are authorized to query and parses the registrar, creation date, and name servers.
+- [ ] Add a module that searches a target's public GitHub or social profiles by username (read-only, public data only).
+- [ ] Merge results from all modules into one structured JSON profile per target.
+- [ ] Add a `--target` and `--modules` CLI flag so a user can run a subset of checks.
+
+#### Project: Network Monitoring Dashboard
+- [ ] Build a Flask app that displays live packet counts and protocol breakdowns from an offline PCAP or a lab capture.
+- [ ] Add a page that lists the top talkers (source IPs) by packet count and bytes transferred.
+- [ ] Refresh the dashboard data periodically using a background thread or scheduled job, not by blocking the request.
+- [ ] Add a simple chart (bar or line) of traffic volume over time.
+- [ ] Add authentication (a simple token or login) so the dashboard isn't open to anyone on the network.
+
+#### Project: Phishing Detection Tool
+- [ ] Write a function that checks a URL for common phishing indicators: IP address instead of domain, excessive subdomains, suspicious TLDs, and punycode.
+- [ ] Use `requests` to fetch a page's HTML and flag login forms that submit to a different domain than the page itself.
+- [ ] Use `re` to detect lookalike/typosquatted domains against a list of legitimate domains (e.g., `paypa1.com` vs `paypal.com`).
+- [ ] Score each URL and classify it as Low/Medium/High risk with the specific reasons for the score.
+- [ ] Build a small test set of known-safe and known-phishing (publicly documented, inert) URLs and report your tool's accuracy.
+
+#### Project: AI-Powered Security Assistant
+- [ ] Build a Flask app that accepts a pasted log snippet or scan result and sends it to an LLM API for a plain-English summary.
+- [ ] Store the API key in an environment variable and never log the raw request or response if it contains sensitive data.
+- [ ] Add a prompt template that asks the model to classify findings by severity and suggest next steps, not auto-remediate.
+- [ ] Add input length limits and basic rate limiting so one user can't exhaust your API quota.
+- [ ] Log every request's metadata (timestamp, input length, response time) without logging the sensitive content itself.
+
+#### Project: Malware Sandbox
+- [ ] Build a controlled, isolated VM or container environment before running any untrusted sample — never run one on your main machine.
+- [ ] Use `subprocess` to run a sample inside the isolated environment with a timeout and capture stdout/stderr.
+- [ ] Monitor and log file system changes made by the sample during execution (new/modified/deleted files).
+- [ ] Monitor network connection attempts made by the sample using an offline or isolated network capture.
+- [ ] Generate a report combining static analysis (hashes, strings, IOCs) and dynamic behavior observed during the run.
+- [ ] ⚠️ *Isolated lab environment only — never execute untrusted samples on a system connected to your real network.*
+
 #### Project: Firewall Evasion Script (Outbound Tester)
 - [ ] ⚠️ *Authorized networks only.* Write a script that attempts outbound TCP connections on ports 80, 443, 53, 8080, 8443, 22, and 21 and reports which succeed.
 - [ ] Use `subprocess` to call `curl` and capture its exit code for each port test.
@@ -621,6 +680,13 @@ Use this as a learning checklist. Solve each question yourself, test edge cases,
 - [ ] Add a module that checks HTTP response headers for missing security headers (`Strict-Transport-Security`, `X-Frame-Options`, `Content-Security-Policy`).
 - [ ] Add a module that checks for default credentials on common services (FTP, SSH) using a small wordlist — ⚠️ authorized targets only.
 - [ ] Output findings as a structured JSON report.
+
+#### Project: Packet Inspection Tool
+- [ ] Build a tool that loads an offline PCAP and flags packets matching specific signatures (e.g., plaintext credentials, known malicious ports).
+- [ ] Add protocol-specific parsing for DNS queries and HTTP requests, extracting hostnames and URIs.
+- [ ] Reconstruct a TCP stream's payload from captured packets for a single connection.
+- [ ] Export flagged packets to a separate PCAP file using `scapy.wrpcap()` for further review.
+- [ ] Write a summary report of total packets, protocol breakdown, and flagged findings.
 
 ---
 
@@ -703,11 +769,29 @@ Use this as a learning checklist. Solve each question yourself, test edge cases,
 - [ ] Add Bootstrap styling with a navbar linking all tools.
 - [ ] Run tool functions in a background thread and show a "scanning..." message while waiting.
 
+#### Project: Personal Website for Tools & Reports
+- [ ] Write a static HTML page listing your completed projects, each with a short description and a link to its repo.
+- [ ] Deploy the page using GitHub Pages (or Netlify) and confirm it loads over HTTPS.
+- [ ] Add a page per project with a short write-up: what it does, what you learned, and a screenshot or sample output.
+- [ ] Add a downloadable ZIP link for one finished project's source code.
+
+#### Project: Markdown to Medium Sync Pipeline
+- [ ] Use the `markdown` library to convert a local `.md` write-up into HTML.
+- [ ] Use `html2text` to confirm the conversion round-trips cleanly back to readable Markdown.
+- [ ] Write a script that watches a folder for new/changed `.md` files and regenerates the HTML output automatically.
+- [ ] (Optional) Add a GitHub Actions workflow that runs the conversion script on every push to `main`.
+
 #### Project: Email Notification Bot
 - [ ] Use `smtplib` and `email.mime.text.MIMEText` to send a plain-text email over TLS (port 587).
 - [ ] Read SMTP credentials from environment variables.
 - [ ] Write a watcher function that monitors a log file for a pattern (e.g., "FAILED LOGIN") and sends an alert email when found.
 - [ ] Add attachment support: send the log file as an email attachment using `email.mime.multipart`.
+
+#### Project: Proof of Concept Index Page
+- [ ] Build a single HTML page with a table of contents linking to every PoC tool you've built, grouped by phase.
+- [ ] Generate the page's HTML automatically from a Markdown source file instead of hand-writing HTML.
+- [ ] Add a short "authorized use only" disclaimer visible on the index page.
+- [ ] Use this page as the entry point when presenting your projects in an interview or portfolio review.
 
 ---
 
