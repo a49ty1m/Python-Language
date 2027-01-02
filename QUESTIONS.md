@@ -1,8 +1,6 @@
-# Python — Automation, Networking & Security Practice Questions
+# Python, Data Analysis, Networking & Security — Practice Questions
 
 Use this as a learning checklist. Solve each question yourself, test edge cases, and keep solutions in clearly named files. For networking and security exercises, use only systems, accounts, and packet captures you own or are explicitly authorized to test.
-
----
 
 ---
 
@@ -10,11 +8,11 @@ Use this as a learning checklist. Solve each question yourself, test edge cases,
 
 ### 1.1 Variables, Data Types, and Operators
 
-- [ ] Create variables for a student's name, age, room number, and CGPA. Print both their values and data types.
-- [ ] Take two numbers as input and display their addition, subtraction, multiplication, division, floor division, modulus, and exponentiation.
-- [ ] Explain with code when to use `int`, `float`, `str`, `bool`, and `None`.
-- [ ] Write a program that converts a user-entered age from a string to an integer safely (handle `ValueError`).
-- [ ] Check whether a student is eligible for placement when CGPA is at least 7 and there are no backlogs.
+- [x] Create variables for a student's name, age, room number, and CGPA. Print both their values and data types.
+- [x] Take two numbers as input and display their addition, subtraction, multiplication, division, floor division, modulus, and exponentiation.
+- [x] Explain with code when to use `int`, `float`, `str`, `bool`, and `None`.
+- [x] Write a program that converts a user-entered age from a string to an integer safely (handle `ValueError`).
+- [x] Check whether a student is eligible for placement when CGPA is at least 7 and there are no backlogs.
 - [ ] Predict the result of comparison and logical expressions using `and`, `or`, and `not`.
 - [ ] Swap two variables with and without using a temporary variable.
 - [ ] Build a simple bill calculator that applies a percentage discount and tax in the correct order.
@@ -54,7 +52,16 @@ Use this as a learning checklist. Solve each question yourself, test edge cases,
 - [ ] Use advanced f-string formatting: align text, pad numbers with leading zeros, show two decimal places, and format a large number with a thousands separator.
 - [ ] Explain raw strings (`r"..."`) and when they are necessary (e.g., Windows file paths, regex patterns).
 
-### 1.4 Collections
+### 1.4 Lambda Functions
+
+- [ ] Write a `lambda` that squares a number and use it directly in an expression.
+- [ ] Use `lambda` with `sorted()` to sort a list of tuples by the second element.
+- [ ] Use `map()` with a `lambda` to convert a list of Celsius temperatures to Fahrenheit.
+- [ ] Use `filter()` with a `lambda` to keep only even numbers from a list.
+- [ ] Use `reduce()` from `functools` with a `lambda` to compute the product of all numbers in a list.
+- [ ] Explain when a named function is preferable to a `lambda` and when a `lambda` is the right choice.
+
+### 1.5 Collections
 
 #### Lists
 
@@ -98,7 +105,7 @@ Use this as a learning checklist. Solve each question yourself, test edge cases,
 - [ ] Use a dictionary comprehension to invert a dictionary (swap keys and values).
 - [ ] Merge two dictionaries using the `|` operator (Python 3.9+) and explain what happens when keys clash.
 
-### 1.5 Functions, Modules, and Project Structure
+### 1.6 Functions, Modules, and Project Structure
 
 - [ ] Write reusable functions for `is_even`, `calculate_grade`, and `calculate_factorial` with docstrings.
 - [ ] Explain positional arguments, keyword arguments, default arguments, `*args`, and `**kwargs` with one example each.
@@ -108,14 +115,8 @@ Use this as a learning checklist. Solve each question yourself, test edge cases,
 - [ ] Create a small package with `__init__.py` and explain the difference between absolute and relative imports.
 - [ ] Organize a command-line project into `src/`, `tests/`, `data/`, `README.md`, and `requirements.txt`.
 - [ ] Write a function that accepts a callback function as an argument and calls it with a result.
-- [ ] Write a `lambda` that squares a number and use it directly in an expression.
-- [ ] Use `lambda` with `sorted()` to sort a list of tuples by the second element.
-- [ ] Use `map()` with a `lambda` to convert a list of Celsius temperatures to Fahrenheit.
-- [ ] Use `filter()` with a `lambda` to keep only even numbers from a list.
-- [ ] Use `reduce()` from `functools` with a `lambda` to compute the product of all numbers in a list.
-- [ ] Explain when a named function is preferable to a `lambda` and when a `lambda` is the right choice.
 
-### 1.6 Advanced Python Features
+### 1.7 Advanced Python Features
 
 - [ ] Write a decorator that logs a function's name, arguments, and return value before and after it runs.
 - [ ] Use `functools.wraps` inside a decorator and explain why it preserves the wrapped function's `__name__` and `__doc__`.
@@ -129,7 +130,7 @@ Use this as a learning checklist. Solve each question yourself, test edge cases,
 - [ ] Create a `@contextmanager`-based context manager (using `contextlib`) that reports whether a block completed successfully.
 - [ ] Implement an iterator class with `__iter__` and `__next__` that yields a fixed number of countdown values.
 
-### 1.7 Object-Oriented Programming
+### 1.8 Object-Oriented Programming
 
 - [ ] Create a `Student` class with name, roll number, course, a constructor (`__init__`), and a `display` method.
 - [ ] Create an `Employee` class that raises salary by 10% and displays the updated data.
@@ -147,7 +148,7 @@ Use this as a learning checklist. Solve each question yourself, test edge cases,
 - [ ] Use `@dataclass` to define a data-holding class and compare it with an equivalent regular class that has `__init__`, `__repr__`, and `__eq__`.
 - [ ] Create an Abstract Base Class using `ABC` and `@abstractmethod`; show that it cannot be instantiated directly.
 
-### 1.8 Files, Exceptions, and Environments
+### 1.9 Files, Exceptions, and Environments
 
 - [ ] Create `student.txt`, write your name, read it back, then append your city — use `with open(...)` throughout.
 - [ ] Write multiple student records to a file and read them back; explain file modes `r`, `w`, `a`, `x`, `b`, and `+`.
@@ -159,52 +160,13 @@ Use this as a learning checklist. Solve each question yourself, test edge cases,
 - [ ] Install a package with `pip`, generate `requirements.txt` with pinned versions, and reproduce the environment in a new virtual environment.
 - [ ] Explain why package versions should be pinned and how to check them for known vulnerabilities.
 
-### 1.9 Modern Python Syntax (3.8 – 3.12)
+### 1.10 Modern Python Syntax (3.8 – 3.12)
 
 - [ ] Use the walrus operator (`:=`) in a `while` loop to read and process input without repeating the call.
 - [ ] Use `match`/`case` (Python 3.10+) to handle HTTP status codes cleanly; include a wildcard `case _:` fallback.
 - [ ] Use `match`/`case` with a sequence pattern to destructure a list and with a mapping pattern to destructure a dictionary.
 - [ ] Merge two dictionaries with `|` and update one in-place with `|=`; explain what happens when keys overlap.
 - [ ] Show positional-only parameters (`/`) and keyword-only parameters (`*`) in a function signature.
-
----
-
----
-
----
-
-## 🟢 Phase 2 — Beginner Projects
-
-### 🟢 Phase 2 — Beginner Projects
-
-#### Project: Password Strength Checker
-- [ ] Build a password strength checker that scores a password based on length, uppercase, lowercase, digits, and special characters. Print "Weak", "Medium", or "Strong".
-- [ ] Add a password generator that creates a random password of a specified length using `secrets` and `string` modules.
-- [ ] Add entropy calculation: estimate crack time assuming 10 billion guesses/second.
-- [ ] Wrap the checker in a simple `tkinter` GUI with a "Show/Hide password" toggle button.
-- [ ] Add a "Copy to clipboard" button using `pyperclip`.
-
-#### Project: Port Scanner & Banner Grabber
-- [ ] Write a TCP port scanner using `socket` that scans ports 1–1024 on a given IP and prints open ports.
-- [ ] Add banner grabbing: after connecting to an open port, receive up to 1024 bytes and decode as UTF-8 (handle decode errors).
-- [ ] Add threading with `threading.Thread` and a `queue.Queue` to scan multiple ports concurrently.
-- [ ] Add a timeout argument and implement connection timeout with `socket.setdefaulttimeout()`.
-- [ ] Export scan results to a `.csv` file with columns: port, status, banner.
-- [ ] Add `--target`, `--start-port`, `--end-port`, and `--threads` CLI arguments using `argparse`.
-
-#### Project: Simple Website Scraper
-- [ ] Use `requests` to fetch a webpage and `BeautifulSoup` to parse and print all `<h1>` headlines.
-- [ ] Extract all hyperlinks (`<a href>`) from a page and filter only external links (starting with http/https).
-- [ ] Save scraped headlines to a `.txt` file, one per line.
-- [ ] Add error handling for connection errors, timeouts, and non-200 status codes.
-- [ ] Add a `User-Agent` header to avoid basic bot detection.
-
-#### Project: System Info & Geolocation Extractor
-- [ ] Use `platform` to print OS name, version, architecture, and hostname.
-- [ ] Use `uuid` and `getmac` to retrieve the machine's MAC address.
-- [ ] Use `requests` to query `https://ipapi.co/json/` and extract public IP, ISP, city, country, and coordinates.
-- [ ] Format all data into a readable report and save to `system_info.txt`.
-- [ ] Handle cases where the geolocation API is unreachable (timeout, HTTP error).
 
 ---
 
@@ -238,7 +200,7 @@ Use this as a learning checklist. Solve each question yourself, test edge cases,
 - [ ] Read a file's full contents and write new contents using `Path.read_text()` and `Path.write_text()`.
 - [ ] Extract the file name, stem (name without extension), suffix (extension), and parent directory from a path.
 - [ ] Create a new directory and all necessary parent directories using `Path.mkdir(parents=True, exist_ok=True)`.
-- [ ] Resolve a user-supplied path with `Path.resolve()` and confirm it starts with the expected root using `Path.is_relative_to()`.
+- [ ] Use `pathlib` to ensure a user-supplied output file stays inside an allowed project directory (prevent path traversal).
 
 ### 2.4 `os` and `sys` Modules
 
@@ -335,8 +297,6 @@ Use this as a learning checklist. Solve each question yourself, test edge cases,
 
 ---
 
----
-
 ## 3. Mini Projects
 
 - [ ] Build a menu-driven ATM: check balance, deposit, withdraw, and exit — prevent overdrafts and validate all input.
@@ -353,110 +313,83 @@ Use this as a learning checklist. Solve each question yourself, test edge cases,
 
 ---
 
----
+## 4. NumPy Practice Questions
+
+### 4.1 Arrays and Attributes
+
+- [ ] Import NumPy and create 1D arrays of integers, decimal values, employee IDs, even numbers, and odd numbers.
+- [ ] Compare multiplying a Python list by 2 with multiplying a NumPy array by 2 — explain the difference.
+- [ ] Create a 3×3 matrix, a 2×4 matrix, marks for three students across three subjects, and a 3D array containing two 2×3 matrices.
+- [ ] For a 2D array, print `ndim`, `shape`, `size`, `dtype`, `itemsize`, `nbytes`, and `T` (transpose).
+- [ ] Create arrays with `zeros`, `ones`, `eye`, `arange`, and `linspace`; explain a real use case for each.
+- [ ] Convert a Python list to a NumPy array and explicitly change its data type with `astype`.
+- [ ] Create a reproducible array of random integers using `np.random.default_rng(seed=42)`.
+- [ ] Reshape a 1D array of 12 elements into shapes `(3, 4)`, `(2, 6)`, and `(2, 2, 3)` using `reshape`.
+
+### 4.2 Operations and Broadcasting
+
+- [ ] Perform element-wise addition, subtraction, multiplication, division, floor division, exponentiation, and modulus on two equal-shaped arrays.
+- [ ] Add 100 to every value, multiply every value by 3, and square and cube each value in an array.
+- [ ] Add a column vector to a row vector; explain the broadcasting rule that makes the shapes compatible.
+- [ ] Intentionally trigger a broadcasting shape-mismatch error; explain how to reshape one array to fix it.
+- [ ] Use aggregation functions to find `sum`, `mean`, `min`, and `max` along each axis of a 2D array.
+- [ ] Round decimal array values and explain the difference between element-wise operations and matrix multiplication (`@` or `np.dot`).
+- [ ] Increase employee salaries by ₹5,000, give a 20% increment, and reduce electricity bills by ₹200 using vectorized operations.
+
+### 4.3 Indexing, Slicing, and Filtering
+
+- [ ] Print the first, third, last, and second-last elements of an array; then change the second and last values in-place.
+- [ ] Slice: first four values, last three values, every second value, indices 2–5, and a reversed array.
+- [ ] Iterate through all values in a 1D array, all rows in a 2D array, and every individual element using `nditer`.
+- [ ] Use Boolean indexing to find all values greater than 50, below 30, even, odd, and between two bounds.
+- [ ] Use a Boolean mask to replace every negative value in an array with zero.
+- [ ] Extract a rectangular submatrix using row and column slices; use fancy indexing with an index array.
+- [ ] Print passing marks (≥ 50), failing marks, and marks above 80 from a marks array.
+
+### 4.4 Applied NumPy Challenges
+
+- [ ] Build a payroll script: increase all salaries by 20%, identify salaries above ₹50,000, give a ₹3,000 raise to those below ₹40,000, and display final values.
+- [ ] Build a student marks script: add five grace marks, identify passing students, flag scores above 80, and print updated marks.
+- [ ] Write a function that receives a numeric array and returns count, mean, median, min, max, and standard deviation.
+- [ ] Create a 2D marks matrix and calculate each student's total, average, highest score, and pass/fail result.
+- [ ] Normalize a numeric array to a 0–1 range; handle the case where all values are identical.
+- [ ] Combine two compatible arrays using `np.concatenate`, `np.vstack`, and `np.hstack`; explain when to use each.
+- [ ] Save a NumPy array to disk with `np.save` / `np.savetxt` and load it back without losing shape or type.
+- [ ] Compare a loop-based calculation with a vectorized NumPy calculation; measure the time difference with `time.perf_counter`.
 
 ---
 
-## 🟡 Phase 3 — Intermediate Projects
+## 5. Pandas and Data Analysis
 
-### 🟡 Phase 3 — Intermediate Projects
+### 5.1 DataFrame Basics
 
-#### Project: Subdomain Enumerator
-- [ ] Write a subdomain enumerator that reads from a wordlist file and uses `dnspython` (`dns.resolver.resolve`) to check if each subdomain resolves.
-- [ ] Add threading with `concurrent.futures.ThreadPoolExecutor` to run DNS lookups in parallel.
-- [ ] Record only subdomains that return an `A` record and save them to a file.
-- [ ] Add a rate-limiting delay between requests to avoid DNS flooding.
-- [ ] Handle `NXDOMAIN`, `NoAnswer`, and `Timeout` exceptions from `dnspython` gracefully.
+- [ ] Load the Amazon sales CSV with `pd.read_csv` and display the first five rows, last five rows, and five random rows.
+- [ ] Print the DataFrame's `shape`, `columns`, `index`, `dtypes`, `info()`, and `describe()` (for both numeric and object columns).
+- [ ] Explain the difference between a Pandas `Series` and a `DataFrame` with a code example for each.
+- [ ] Select single columns, multiple columns, and a column subset; explain `[[]]` vs `[]` notation.
+- [ ] Use `iloc` to select row 0, rows 0–4, rows 20–30, and a rectangular row/column slice.
+- [ ] Use `loc` to select rows and columns by label; apply a Boolean filter using `loc`.
+- [ ] Explain when `loc` is preferable to `iloc` and when `iloc` is the right choice.
+- [ ] Rename columns, create a derived column (e.g., `Profit_Margin = Profit / Sales * 100`), and save the cleaned DataFrame to a new CSV.
 
-#### Project: Log Analyzer & IOC Extractor
-- [ ] Read a large log file line by line (stream, do not load into memory) using `open()` and iterate.
-- [ ] Use `re` to extract: IPv4 addresses (`\d{1,3}(\.\d{1,3}){3}`), HTTP status codes, and timestamps.
-- [ ] Count occurrences of each IP and print the top 10 most frequent using `collections.Counter`.
-- [ ] Extract indicators of compromise (IOCs): IPs, domain names, MD5/SHA256 hashes, and URLs — write each to a separate output file.
-- [ ] Add CSV output with `csv.DictWriter`: columns for timestamp, IP, status code, and URL.
-- [ ] Parse a JSON-format log file and extract the same fields using `json.loads()`.
+### 5.2 Amazon Sales Analysis Questions
 
-#### Project: API Automation Tool & Vulnerability Checker
-- [ ] Use `requests.Session()` to make authenticated API calls with a Bearer token set in session headers.
-- [ ] Write a function that checks if an API endpoint returns the expected HTTP status code and content-type header.
-- [ ] Add retry logic with exponential backoff using `time.sleep` and a loop.
-- [ ] Use `json` to parse the response and extract nested fields; handle `KeyError` and `JSONDecodeError`.
-- [ ] Store API keys in environment variables using `os.getenv()` — never hardcode credentials.
-
-#### Project: Packet Analyzer
-- [ ] Use `scapy` to sniff 10 packets on the default interface and print the source IP, destination IP, and protocol.
-- [ ] Filter captured packets for only TCP packets and print the destination port.
-- [ ] Read a `.pcap` file using `scapy.rdpcap()` and count how many packets are HTTP vs HTTPS.
-- [ ] Use `pyshark` to capture packets and print HTTP request methods and URIs.
-- [ ] Write a packet summary to a CSV: timestamp, src_ip, dst_ip, protocol, length.
-
-#### Project: Discord Bot
-- [ ] Build a Discord bot with `discord.py` that handles at least three commands: `!ping`, `!userinfo`, and `!help` — each with a formatted embed response.
-- [ ] Add a `!userinfo` command that returns the sender's username, ID, joined date, and roles.
-- [ ] Load the bot token from an environment variable; refuse to start if the variable is missing.
-- [ ] Deploy the bot to run continuously with reconnect logic and log all events to a rotating file.
-- [ ] Write a command that reads from a local JSON config file and responds with configurable data.
-
-#### Project: Simple Malware Analysis Tool
-- [ ] Open a suspicious binary file in `rb` mode and use `re.findall` to extract all printable ASCII strings of length ≥ 6.
-- [ ] Search extracted strings for IOC patterns: IPv4s, domains, URLs, file paths, registry keys.
-- [ ] Compute MD5, SHA1, and SHA256 hashes of the file using `hashlib`.
-- [ ] Look up the SHA256 hash against VirusTotal's public API and print the detection ratio.
-- [ ] Write a report with all findings to a JSON file.
-
-#### Project: Web Crawler & Directory Brute Forcer
-- [ ] Write a web crawler using `requests` + `BeautifulSoup` that starts from a seed URL and collects all links up to depth 2.
-- [ ] Add deduplication using a `set` and respect `robots.txt` by checking it with `urllib.robotparser`.
-- [ ] Write a directory brute forcer that reads a wordlist and sends GET requests to `base_url/word`; record all non-404 responses.
-- [ ] Use `Selenium` to render a JavaScript-heavy page and extract dynamic content not available via `requests`.
-- [ ] Add `urllib.parse.urljoin` to properly resolve relative URLs to absolute.
-
-#### Project: Report Generator
-- [ ] Build a report generator that reads structured results from a CSV or JSON file and produces a human-readable text summary.
-- [ ] Add a function that renders the same data as a formatted Markdown table.
-- [ ] Add an HTML report template (using simple string formatting or `string.Template`) with a title, summary counts, and a results table.
-- [ ] Add command-line options (`--input`, `--format csv|json|html|md`, `--output`) using `argparse`.
-- [ ] Add logging that records how many records were processed, skipped, or failed, with a timestamp and run ID.
-- [ ] Handle malformed input rows gracefully and report them separately instead of crashing the whole run.
-
-#### Project: Remote Automation & Secure Communication Tool
-- [ ] Use `paramiko` to connect to an SSH server you own with key-based authentication and run a fixed, harmless command.
-- [ ] Add SFTP file upload and download using `paramiko.SFTPClient`, with host-key verification enabled.
-- [ ] Use the `cryptography` library to encrypt a config value with `Fernet` before writing it to disk, and decrypt it on load.
-- [ ] Add a command runner that executes a short allowlist of remote commands and logs each command, exit code, and output.
-- [ ] Handle authentication failures, timeouts, and unreachable hosts without leaking credentials in error messages or logs.
-- [ ] Store the SSH key path and remote host in a config file, never hardcoded in the script.
-
-#### Project: Educational Keylogger PoC
-- [ ] ⚠️ *Lab/test systems only.* Use `pynput.keyboard.Listener` to capture keystrokes and write them to a log file with timestamps.
-- [ ] Use `win32gui.GetWindowText(win32gui.GetForegroundWindow())` to log the active window title alongside keystrokes.
-- [ ] Use `getmac.get_mac_address()` and `requests` to log the system's MAC and public IP at startup.
-- [ ] Use `smtplib` to email the log file to yourself every N minutes; store credentials in environment variables.
-- [ ] Add a stop mechanism: listen for a secret key combination to stop logging cleanly.
-
-#### Project: Browser Autofill Attack Simulation
-- [ ] ⚠️ *Security awareness only, local use.* Use `Flask` to serve an HTML login form at `localhost:5000`.
-- [ ] Log any submitted form data (username, password) to a local file.
-- [ ] Add hidden fields to demonstrate autofill filling fields the user cannot see.
-- [ ] Add a results page that shows what data was captured, to demonstrate the risk to users.
-
-#### Project: Phishing Page PoC (Offline Awareness)
-- [ ] ⚠️ *Offline/local only.* Use `Flask` + `Jinja2` to serve a cloned-looking login page.
-- [ ] Store submitted credentials to a local JSON log file.
-- [ ] After submission, redirect the user to the legitimate site (or a "wrong password" page).
-- [ ] Add a `/admin` route that shows all captured entries — password-protected with a hardcoded admin token.
-
-#### Project: Python .exe Binder with Image
-- [ ] ⚠️ *Education only.* Use `zipfile` to append a `.exe` file to the end of a `.jpg` image.
-- [ ] Script a steganography awareness demo: combine a `.jpg` and a text payload using binary append; verify the resulting file still opens as an image.
-- [ ] Use `pyinstaller` to compile a Python script to a standalone `.exe` with `--onefile`.
-- [ ] Explain what a "polyglot file" is and why antivirus tools may or may not detect this technique.
+- [ ] How many orders are in the dataset? What is the data type of the Profit column?
+- [ ] What is the minimum customer age, and which customer has the highest single-order profit?
+- [ ] Filter and display all Electronics records; repeat for Fashion, Books, Beauty, and Home.
+- [ ] Display orders where profit > 5,000, customer age > 40, delivery days > 7, discount < 10, and rating < 3.
+- [ ] Calculate total sales and total profit by category; identify the best-performing category by each measure.
+- [ ] Find the average sales, profit, discount, rating, and delivery days by category using `groupby`.
+- [ ] Identify the five highest-profit orders and the five largest-discount orders using `nlargest`.
+- [ ] Check for missing values and duplicate orders; explain how you would handle each issue.
+- [ ] Create a reusable `generate_report(df)` function that prints key sales metrics to the console.
+- [ ] Plot a bar chart of total sales by category and a histogram of customer ages using the DataFrame's `.plot()` method.
 
 ---
 
-## 4. Networking Programming
+## 6. Networking Programming
 
-### 4.1 Networking Foundations
+### 6.1 Networking Foundations
 
 - [ ] Explain IP addresses, ports, sockets, TCP, UDP, client–server architecture, and the TCP three-way handshake.
 - [ ] Explain the differences among HTTP, HTTPS, DNS, TLS, and SSH.
@@ -467,7 +400,7 @@ Use this as a learning checklist. Solve each question yourself, test edge cases,
 - [ ] Explain NAT, firewalls, proxies, and load balancers at a conceptual level.
 - [ ] Convert a port number to a service name using `socket.getservbyport`.
 
-### 4.2 Socket Programming
+### 6.2 Socket Programming
 
 - [ ] Create a TCP echo server bound to `127.0.0.1` and a matching client that sends and receives text.
 - [ ] Extend the TCP server to serve multiple local clients using threads.
@@ -480,7 +413,7 @@ Use this as a learning checklist. Solve each question yourself, test edge cases,
 - [ ] Add a `QUIT` command to a local client/server pair that closes the connection cleanly on both ends.
 - [ ] Demonstrate the difference between a blocking and a non-blocking socket with a short local example.
 
-### 4.3 HTTP, REST APIs, and Concurrency
+### 6.3 HTTP, REST APIs, and Concurrency
 
 - [ ] Send HTTP GET, POST, PUT, PATCH, and DELETE requests with `requests` to a safe test API; inspect status code, headers, and JSON response.
 - [ ] Explain REST resources, HTTP methods, status codes (2xx, 3xx, 4xx, 5xx), query parameters, headers, and pagination.
@@ -488,15 +421,15 @@ Use this as a learning checklist. Solve each question yourself, test edge cases,
 - [ ] Implement exponential backoff with jitter for transient failures; respect a `Retry-After` header when present.
 - [ ] Compare certificate verification enabled vs disabled; explain why verification must never be disabled in production.
 - [ ] Use `ssl` to inspect the certificate presented by an HTTPS host (subject, issuer, validity dates).
-- [ ] Use `dnspython` to perform a PTR (reverse DNS) lookup for a given IP address and handle `NXDOMAIN` gracefully.
+- [ ] Query A, AAAA, MX, NS, and TXT records with `dnspython` for a domain you are permitted to examine.
 - [ ] Resolve a hostname to all returned IPv4 and IPv6 addresses; print results in a readable table.
-- [ ] Use `urllib.parse.urljoin` to resolve relative redirect URLs returned by an HTTP response into absolute URLs.
+- [ ] Use `urllib.parse` to safely construct an API URL from a base URL and user-supplied query values.
 - [ ] Fetch several permitted URLs concurrently with `asyncio.gather` and limit concurrency with `asyncio.Semaphore`.
 - [ ] Write the same I/O-bound networking task three ways — `threading`, `multiprocessing`, and `asyncio` — and compare performance and code complexity.
 - [ ] Measure sequential vs concurrent request time for several local or permitted HTTP requests.
 - [ ] Explain how a client should handle: DNS failure, connection refused, timeout, TLS verification failure, and a 500 response.
 
-### 4.4 `asyncio` Deep Dive
+### 6.4 `asyncio` Deep Dive
 
 - [ ] Write a basic `async def` coroutine and run it with `asyncio.run()`.
 - [ ] Use `await asyncio.sleep()` inside a coroutine and explain the difference from `time.sleep()`.
@@ -507,11 +440,9 @@ Use this as a learning checklist. Solve each question yourself, test edge cases,
 
 ---
 
----
+## 7. Python Security Libraries
 
-## 5. Python Security Libraries
-
-### 5.1 HTTP and Web Automation
+### 7.1 HTTP and Web Automation
 
 - [ ] **requests:** Use `Session` objects, custom headers, query parameters, cookies, basic auth, and bearer tokens.
 - [ ] **requests:** Download a permitted JSON resource, validate its content type, and save a formatted local copy.
@@ -528,7 +459,7 @@ Use this as a learning checklist. Solve each question yourself, test edge cases,
 - [ ] Compare `requests`, BeautifulSoup, and Selenium: state when each is the appropriate choice.
 - [ ] Write a web-automation configuration that defines a target allowlist, rate limit, timeout, and user agent.
 
-### 5.2 Networking and Reconnaissance
+### 7.2 Networking and Reconnaissance
 
 - [ ] **socket:** Build an authorized localhost service checker that tests a fixed allowlist of ports and reports open/closed/error states.
 - [ ] **socket:** Write a function that validates hostnames and ports before attempting a connection to an authorized target.
@@ -545,52 +476,7 @@ Use this as a learning checklist. Solve each question yourself, test edge cases,
 - [ ] **pyshark:** Filter an offline PCAP for DNS or HTTP traffic and export a small CSV summary.
 - [ ] Compare Scapy and PyShark: installation, packet representation, filtering capabilities, and best use cases.
 
-### 5.3 System, Platform, and I/O Libraries
-
-- [ ] **platform:** Print OS name, version, machine type, and Python implementation using `platform.system()`, `platform.version()`, `platform.machine()`, and `platform.python_implementation()`.
-- [ ] **platform:** Detect whether the script is running on Windows, Linux, or macOS and branch behavior accordingly.
-- [ ] **platform:** Use `platform.node()` to retrieve the machine's hostname and `platform.processor()` for CPU info.
-- [ ] **uuid:** Generate a UUID4 with `uuid.uuid4()` and explain why UUID4 is preferred for random identifiers over sequential IDs.
-- [ ] **uuid:** Generate a UUID5 (namespace + name) and explain the difference from UUID4.
-- [ ] **getmac:** Retrieve the MAC address of the default network interface with `getmac.get_mac_address()`; handle the case where no MAC is found.
-- [ ] **getmac:** Retrieve the MAC address for a specific remote IP using `get_mac_address(ip="x.x.x.x")` and explain what ARP cache lookups mean.
-- [ ] **smtplib:** Connect to an SMTP server over TLS (port 587) with `smtplib.SMTP` and `starttls()`; authenticate with credentials stored in environment variables.
-- [ ] **smtplib:** Send a plain-text email using `sendmail()`; construct the message string with the correct `To:`, `From:`, `Subject:` headers.
-- [ ] **email + ssl:** Build a structured email using `email.mime.text.MIMEText` and `email.mime.multipart.MIMEMultipart`; add a plain-text and an HTML part.
-- [ ] **email + ssl:** Attach a file to an email using `email.mime.base.MIMEBase` and `encoders.encode_base64()`.
-- [ ] **email + ssl:** Wrap an SMTP connection in `ssl.create_default_context()` for port 465 (implicit TLS) and explain the difference from STARTTLS.
-- [ ] **zipfile:** Create a `.zip` archive from a list of files using `zipfile.ZipFile` in write mode.
-- [ ] **zipfile:** Extract all files from a `.zip` archive to a target directory; list archive contents without extracting using `namelist()`.
-- [ ] **zipfile:** Read a file directly from inside a `.zip` without extracting it to disk.
-- [ ] **zipfile:** Create a password-protected ZIP archive and explain why ZIP encryption is weak and what to use instead for secure archiving.
-- [ ] **zipfile:** Detect whether a `.jpg` or `.png` file has appended ZIP data by checking for a `PK` magic byte signature at non-zero offsets.
-- [ ] **pyinstaller:** Compile a Python script to a standalone executable with `pyinstaller --onefile script.py`; explain what the `dist/` directory contains.
-- [ ] **pyinstaller:** Use a `.spec` file to customize the build: add hidden imports, include data files, and change the output name.
-- [ ] **pyinstaller:** Explain what UPX compression does to the final executable and when to disable it.
-- [ ] **discord.py:** Create a Discord bot using `discord.ext.commands.Bot`; respond to a `!ping` command with `Pong!`.
-- [ ] **discord.py:** Use `@bot.event` and `on_ready` to confirm the bot is online; use `on_message` to log all messages in a channel.
-- [ ] **discord.py:** Add an async background task with `tasks.loop(seconds=60)` that posts a message to a channel on a timer.
-- [ ] **discord.py:** Load the bot token from an environment variable; explain why hardcoding tokens in source code is a critical security risk.
-- [ ] **discord.py:** Add error handling so the bot responds with a friendly message on `CommandNotFound` and logs the unknown command.
-- [ ] **pynput:** Use `pynput.keyboard.Listener` to start and stop a keyboard listener; log each `key_press` event with a timestamp.
-- [ ] **pynput:** Use `pynput.mouse.Listener` to track mouse click events (button, position, pressed/released) in a lab environment.
-- [ ] **pynput:** Stop a `pynput` listener cleanly by raising `StopException` from inside the callback.
-- [ ] **win32gui (Windows only):** Use `win32gui.GetForegroundWindow()` and `win32gui.GetWindowText()` to retrieve the title of the currently active window.
-- [ ] **win32gui (Windows only):** Poll the active window title every second; log a new entry only when the title changes.
-- [ ] **markdown + html2text:** Convert a Markdown string to HTML using the `markdown` library; convert HTML back to Markdown using `html2text.html2text()`.
-- [ ] **markdown + html2text:** Read a `.md` file, convert it to HTML, and write the result to a `.html` file.
-- [ ] **Flask (expand):** Create a Flask app with at least three routes: `GET /`, `POST /submit`, and `GET /results`; use `flask.request.form` to read form data.
-- [ ] **Flask (expand):** Use `flask.redirect` and `flask.url_for` to redirect a user after a form submission (Post/Redirect/Get pattern).
-- [ ] **Flask (expand):** Use `flask.jsonify` to return a JSON response from an API endpoint; set the correct `Content-Type` header.
-- [ ] **Flask (expand):** Protect a Flask route with a simple token check: read the token from an environment variable and reject requests that do not match.
-- [ ] **Flask (expand):** Explain Flask's debug mode: what it enables, why it must never be on in production, and how to disable it.
-- [ ] **Jinja2:** Use `{{ variable }}` and `{% if %}...{% endif %}` blocks in a Jinja2 template to render dynamic HTML.
-- [ ] **Jinja2:** Use `{% for item in list %}` to render a list of items in a template; use `loop.index` for row numbers.
-- [ ] **Jinja2:** Apply Jinja2 filters: `{{ value | upper }}`, `{{ value | default("N/A") }}`, `{{ value | truncate(50) }}`.
-- [ ] **Jinja2:** Use `{% extends "base.html" %}` and `{% block content %}` to inherit a base template layout.
-- [ ] **Jinja2:** Explain what auto-escaping does in Jinja2 and why it must be enabled when rendering user-supplied data in HTML.
-
-### 5.4 Cryptography and Secure Communications
+### 7.3 Cryptography and Secure Communications
 
 - [ ] **cryptography:** Hash a message with SHA-256 and explain why passwords need a dedicated scheme (e.g., bcrypt, Argon2) rather than plain hashing.
 - [ ] **cryptography:** Generate a Fernet key, encrypt a local test message, and prove that altering the ciphertext causes decryption to fail.
@@ -608,7 +494,7 @@ Use this as a learning checklist. Solve each question yourself, test edge cases,
 - [ ] Explain the purpose of SSH host-key verification and the risk of automatically accepting unknown host keys.
 - [ ] Design a key-rotation plan for an application that uses encrypted configuration values.
 
-### 5.5 Advanced, Controlled Learning
+### 7.4 Advanced, Controlled Learning
 
 - [ ] **pwntools (learn later):** Set up an isolated CTF or intentionally vulnerable local binary environment and learn the library's basic process and ELF-inspection APIs.
 - [ ] **pwntools (learn later):** Practice only against CTF targets or binaries you own; document the target, authorization, and cleanup steps for every exercise.
@@ -618,79 +504,7 @@ Use this as a learning checklist. Solve each question yourself, test edge cases,
 
 ---
 
----
-
----
-
-## 🔴 Phase 4 — Advanced Projects
-
-### 🔴 Phase 4 — Advanced Projects
-
-#### Project: Web Crawler (Advanced)
-- [ ] Extend your Phase 3 crawler to run breadth-first across multiple domains within an explicit allowlist.
-- [ ] Add a scheduler that respects `robots.txt` crawl-delay and a configurable requests-per-second limit.
-- [ ] Use `Selenium` only for pages that fail to render meaningful content via `requests`, and fall back automatically.
-- [ ] Persist crawl state (visited URLs, queue, depth) so the crawl can resume after a restart.
-- [ ] Export a site map as JSON showing parent → child link relationships.
-
-#### Project: OSINT Framework
-- [ ] Combine your subdomain enumerator, website scraper, and system info extractor into one tool with a shared CLI.
-- [ ] Add a module that pulls public WHOIS data for a domain you are authorized to query and parses the registrar, creation date, and name servers.
-- [ ] Add a module that searches a target's public GitHub or social profiles by username (read-only, public data only).
-- [ ] Merge results from all modules into one structured JSON profile per target.
-- [ ] Add a `--target` and `--modules` CLI flag so a user can run a subset of checks.
-
-#### Project: Network Monitoring Dashboard
-- [ ] Build a Flask app that displays live packet counts and protocol breakdowns from an offline PCAP or a lab capture.
-- [ ] Add a page that lists the top talkers (source IPs) by packet count and bytes transferred.
-- [ ] Refresh the dashboard data periodically using a background thread or scheduled job, not by blocking the request.
-- [ ] Add a simple chart (bar or line) of traffic volume over time.
-- [ ] Add authentication (a simple token or login) so the dashboard isn't open to anyone on the network.
-
-#### Project: Phishing Detection Tool
-- [ ] Write a function that checks a URL for common phishing indicators: IP address instead of domain, excessive subdomains, suspicious TLDs, and punycode.
-- [ ] Use `requests` to fetch a page's HTML and flag login forms that submit to a different domain than the page itself.
-- [ ] Use `re` to detect lookalike/typosquatted domains against a list of legitimate domains (e.g., `paypa1.com` vs `paypal.com`).
-- [ ] Score each URL and classify it as Low/Medium/High risk with the specific reasons for the score.
-- [ ] Build a small test set of known-safe and known-phishing (publicly documented, inert) URLs and report your tool's accuracy.
-
-#### Project: AI-Powered Security Assistant
-- [ ] Build a Flask app that accepts a pasted log snippet or scan result and sends it to an LLM API for a plain-English summary.
-- [ ] Store the API key in an environment variable and never log the raw request or response if it contains sensitive data.
-- [ ] Add a prompt template that asks the model to classify findings by severity and suggest next steps, not auto-remediate.
-- [ ] Add input length limits and basic rate limiting so one user can't exhaust your API quota.
-- [ ] Log every request's metadata (timestamp, input length, response time) without logging the sensitive content itself.
-
-#### Project: Malware Sandbox
-- [ ] Build a controlled, isolated VM or container environment before running any untrusted sample — never run one on your main machine.
-- [ ] Use `subprocess` to run a sample inside the isolated environment with a timeout and capture stdout/stderr.
-- [ ] Monitor and log file system changes made by the sample during execution (new/modified/deleted files).
-- [ ] Monitor network connection attempts made by the sample using an offline or isolated network capture.
-- [ ] Generate a report combining static analysis (hashes, strings, IOCs) and dynamic behavior observed during the run.
-- [ ] ⚠️ *Isolated lab environment only — never execute untrusted samples on a system connected to your real network.*
-
-#### Project: Firewall Evasion Script (Outbound Tester)
-- [ ] ⚠️ *Authorized networks only.* Write a script that attempts outbound TCP connections on ports 80, 443, 53, 8080, 8443, 22, and 21 and reports which succeed.
-- [ ] Use `subprocess` to call `curl` and capture its exit code for each port test.
-- [ ] Use `threading` to test all ports concurrently and collect results in a `dict`.
-- [ ] Output a report: `port, protocol, reachable (yes/no)`.
-
-#### Project: Custom Vulnerability Scanner
-- [ ] Build a scanner that accepts a target host and checks for open ports (using socket), banner grabs, and known vulnerable banners (e.g., outdated vsftpd version).
-- [ ] Add a module that checks HTTP response headers for missing security headers (`Strict-Transport-Security`, `X-Frame-Options`, `Content-Security-Policy`).
-- [ ] Add a module that checks for default credentials on common services (FTP, SSH) using a small wordlist — ⚠️ authorized targets only.
-- [ ] Output findings as a structured JSON report.
-
-#### Project: Packet Inspection Tool
-- [ ] Build a tool that loads an offline PCAP and flags packets matching specific signatures (e.g., plaintext credentials, known malicious ports).
-- [ ] Add protocol-specific parsing for DNS queries and HTTP requests, extracting hostnames and URIs.
-- [ ] Reconstruct a TCP stream's payload from captured packets for a single connection.
-- [ ] Export flagged packets to a separate PCAP file using `scapy.wrpcap()` for further review.
-- [ ] Write a summary report of total packets, protocol breakdown, and flagged findings.
-
----
-
-## 6. Authorized Automation Projects
+## 8. Authorized Automation Projects
 
 - [ ] Build a localhost port checker with a small allowlist, connection timeout, clear consent prompt, and CSV/JSON report.
 - [ ] Build an authorized banner grabber for your own test services, with rate limiting and graceful error handling.
@@ -713,15 +527,15 @@ Use this as a learning checklist. Solve each question yourself, test edge cases,
 
 ---
 
----
-
-## 7. Secure Coding Practices
+## 9. Secure Coding Practices
 
 - [ ] Validate type, length, range, format, and allowlisted values for every external input a script accepts.
 - [ ] Create a validation function for a user record; test empty, oversized, malformed, and valid values.
 - [ ] Explain why `eval`, `exec`, unsafe deserialization, unchecked subprocess calls, and string-built SQL are dangerous; demonstrate safe alternatives.
+- [ ] Compare `subprocess.run(shell=True, ...)` with a safe argument-list invocation; explain the security risk of `shell=True`.
 - [ ] Use `pathlib` to ensure a requested output file remains inside an allowed project directory (prevent path traversal).
 - [ ] Design error messages for users and log entries for developers — without exposing secrets, stack traces, or internal infrastructure details.
+- [ ] Configure the `logging` module with levels, timestamps, a rotating file handler, and redaction of sensitive fields.
 - [ ] Store a sample API token in an environment variable, confirm that logs redact it, and verify it is excluded from version control.
 - [ ] Load secrets from environment variables or an approved secret manager; add `.env` and private keys to `.gitignore`.
 - [ ] Separate configuration by environment (development, test, production) and validate it at startup.
@@ -734,9 +548,7 @@ Use this as a learning checklist. Solve each question yourself, test edge cases,
 
 ---
 
----
-
-## 8. Code Quality and Professional Workflow
+## 10. Code Quality and Professional Workflow
 
 - [ ] Use a debugger (`pdb` or IDE breakpoints) to trace a failing program and identify the root cause — avoid relying on `print` statements.
 - [ ] Profile a slow function with `cProfile`; identify the bottleneck and fix it using measured evidence.
@@ -755,47 +567,7 @@ Use this as a learning checklist. Solve each question yourself, test edge cases,
 
 ---
 
----
-
----
-
-## 🏆 Phase 5 — Portfolio Projects
-
-### 🏆 Phase 5 — Portfolio Projects
-
-#### Project: Flask-Based Security Tools Dashboard
-- [ ] Build a Flask app with routes for each tool (port scanner, subdomain enumerator, log analyzer).
-- [ ] Use `flask.request` to accept form input (target IP, domain, log file path) and return results on the same page.
-- [ ] Add Bootstrap styling with a navbar linking all tools.
-- [ ] Run tool functions in a background thread and show a "scanning..." message while waiting.
-
-#### Project: Personal Website for Tools & Reports
-- [ ] Write a static HTML page listing your completed projects, each with a short description and a link to its repo.
-- [ ] Deploy the page using GitHub Pages (or Netlify) and confirm it loads over HTTPS.
-- [ ] Add a page per project with a short write-up: what it does, what you learned, and a screenshot or sample output.
-- [ ] Add a downloadable ZIP link for one finished project's source code.
-
-#### Project: Markdown to Medium Sync Pipeline
-- [ ] Use the `markdown` library to convert a local `.md` write-up into HTML.
-- [ ] Use `html2text` to confirm the conversion round-trips cleanly back to readable Markdown.
-- [ ] Write a script that watches a folder for new/changed `.md` files and regenerates the HTML output automatically.
-- [ ] (Optional) Add a GitHub Actions workflow that runs the conversion script on every push to `main`.
-
-#### Project: Email Notification Bot
-- [ ] Use `smtplib` and `email.mime.text.MIMEText` to send a plain-text email over TLS (port 587).
-- [ ] Read SMTP credentials from environment variables.
-- [ ] Write a watcher function that monitors a log file for a pattern (e.g., "FAILED LOGIN") and sends an alert email when found.
-- [ ] Add attachment support: send the log file as an email attachment using `email.mime.multipart`.
-
-#### Project: Proof of Concept Index Page
-- [ ] Build a single HTML page with a table of contents linking to every PoC tool you've built, grouped by phase.
-- [ ] Generate the page's HTML automatically from a Markdown source file instead of hand-writing HTML.
-- [ ] Add a short "authorized use only" disclaimer visible on the index page.
-- [ ] Use this page as the entry point when presenting your projects in an interview or portfolio review.
-
----
-
-## 9. Learning Outcome
+## 11. Learning Outcome
 
 - [ ] Build a professional Python automation or security-oriented tool from scratch with a clear scope, modular design, tests, documentation, secure configuration, logging, and a reproducible environment.
 - [ ] Explain every dependency and major design decision in the tool.
@@ -806,5 +578,3 @@ Use this as a learning checklist. Solve each question yourself, test edge cases,
 - [ ] Obtain explicit written authorization and define scope before testing any non-local system.
 - [ ] Present the tool's limitations and safe-use boundaries to another learner.
 - [ ] Build one original automation or security tool from scratch — clean structure, full tests, complete docs, and secure configuration included.
-
----
